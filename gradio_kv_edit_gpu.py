@@ -370,4 +370,7 @@ if __name__ == "__main__":
 
     demo = create_demo(args.name)
     
-    demo.launch(server_name='0.0.0.0', share=args.share, server_port=args.port)
+    # demo.launch(server_name='0.0.0.0', share=args.share, server_port=args.port)
+    
+    # 自动寻找空闲端口
+    demo.launch(server_name='0.0.0.0', share=args.share)
